@@ -12,7 +12,7 @@ Para ello, la solución del proyecto se divide en cuatro carpetas:
 
 [ 1. Modelos: Clases base del sistema.](https://github.com/Fer29A11/2do-Parcial/wiki/1.-Modelos:-Clases-base-del-sistema.)
 
- 2. Gestores: Lógica del control de modelos.
+[ 2. Gestores: Lógica del control de modelos.](https://github.com/Fer29A11/2do-Parcial/wiki/2.-Gestores:-L%C3%B3gica-del-control-de-modelos.)
 
  3. Servicio: Coordinación del sistema con modelos y gestores.
 
