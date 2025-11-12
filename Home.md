@@ -14,6 +14,6 @@ Para ello, la solución del proyecto se divide en cuatro carpetas:
 
 [ 2. Gestores: Lógica del control de modelos.](https://github.com/Fer29A11/2do-Parcial/wiki/2.-Gestores:-L%C3%B3gica-del-control-de-modelos.)
 
- 3. Servicio: Coordinación del sistema con modelos y gestores.
+[ 3. Servicio: Coordinación del sistema con modelos y gestores.](https://github.com/Fer29A11/2do-Parcial/wiki/3.-Servicio:-Coordinaci%C3%B3n-del-sistema-con-modelos-y-gestores.)
 
  4. Tests: Pruebas unitarias del código.
