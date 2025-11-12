@@ -1,0 +1,19 @@
+# Problema
+
+Se desea crear un sistema de gestión musical que permita:
+
+* Registrar usuarios.
+* Crear listas de reproducción.
+* Buscar canciones por nombre
+* Ordenar canciones por duración de menor a mayor.
+* Mostrar canciones disponibles.
+
+Para ello, la solución del proyecto se divide en cuatro carpetas:
+
+ 1.- Modelos: Clases base del sistema.
+
+ 2.- Gestores: Lógica del control de modelos.
+
+ 3.- Servicio: Coordinación del sistema con modelos y gestores.
+
+ 4.- Tests: Pruebas unitarias del código.
