@@ -10,7 +10,7 @@ Se desea crear un sistema de gestión musical que permita:
 
 Para ello, la solución del proyecto se divide en cuatro carpetas:
 
- 1. Modelos: Clases base del sistema.
+[ 1. Modelos: Clases base del sistema.](https://github.com/Fer29A11/2do-Parcial/wiki/1.-Modelos:-Clases-base-del-sistema.)
 
  2. Gestores: Lógica del control de modelos.
 
